@@ -1,0 +1,383 @@
+h1{
+    color:green;
+}
+* {
+    /* Reset browser's padding and margin */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+  }
+  .firstNav {
+    background-color:white;
+    width: max-content;
+    height: 180px;
+    border-radius: 5px;
+    display:flex;
+    flex-direction: row;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    
+    padding-top: 0px;
+    column-gap: 3rem;
+    flex-basis: baseline;
+    
+  } 
+  #image{
+    padding-top: 0px;
+    padding-right: 400px;
+    height:min-content;
+    width:min-content;
+    padding-bottom: 5px;
+    padding-left: 10px;
+
+  }
+  .grid-container {
+    display: grid;
+    column-gap: 10px;
+    padding-bottom: 5px;
+  }
+  button{
+    background-color:blue;
+    color: azure;
+    border-radius: 20px;
+    border-width: 2px;
+    height:40px;
+    border-color: blue;
+    width:150px;
+    cursor: pointer;
+  }
+  #navButton{
+    background-color: whitesmoke;
+    color:black;
+    border-color:bisque;
+    font-size:  15px; 
+    width:150px; 
+    height: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    border-color: black;
+    padding-right: 10px;
+
+}
+nav {
+    display:flex;
+    column-gap: 50px;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 18px;
+    padding:10px;
+
+   
+   
+}
+/* pexels-any-lane-5727775 1 */
+.bannerImg{
+display:flex;
+flex-direction: row;
+width: 100%;
+height: 404px;
+left:10px;
+top: 271px;
+background-color: aqua;
+
+
+
+}
+.bannerText{
+    display:flex;
+   
+    justify-content: center;
+    flex-wrap: wrap;
+    align-self: center;
+    padding-top: 20px;
+    font-size: large;
+    padding-bottom: 15px;
+    
+}
+.subheading{
+    display:flex;
+    justify-content: center;
+    align-self: center;
+    font-family:sans-serif;
+    padding-left: 20px;
+    padding-right:10px;
+    padding-top: 10px;
+    font-size:20px;  
+    line-height: 30px ;    
+    align-content: normal;
+    padding-bottom: 15px;     
+                 
+}
+
+.column {
+    float: left;
+    width: 50%;
+    padding-top: 10px;
+    padding-right: 135px;
+    background-color: lavender;
+  }
+  
+  /* Clear floats after the columns */
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+  .column p{
+    font-size: 25px;
+    padding-top: 40px;
+    width:fit-content;
+  height:300px;
+  padding-bottom: 100px;
+  line-height: 30px;
+  font-family: 'sans-serif';
+    
+  }
+  .column h3{
+    font-size:35px;
+    font-family: sans-serif;
+    width:fit-content;
+    height:50px;
+    padding-top: 30px;
+  }
+  .column img{
+    padding-top: 0;
+    height: 346px;
+    width:fit-content;
+    position: relative;
+  }
+  /*.secondRow {
+
+    display:block;
+    
+    background-color: darkseagreen;
+    width:fit-content;
+    height:fit-content;
+    align-content: stretch;
+   
+
+
+  }
+  .secondRow h3{
+    font-size: 40px;
+    padding-top: 160px;
+    text-align: center;
+  
+  }
+  .secondRow p{
+
+    font-size:15px;
+    width:fit-content;
+    padding-top: 55px;
+   
+  }
+  .secondRow li{
+ 
+    font-size: 15px;
+    width:300%;
+    height:60%;
+   object-position: center;
+
+  }
+  .secondRow img{
+
+    padding-left: 75%;
+    width:300%;
+    padding-bottom: 130px;
+    height:100%;
+    padding-right: 10%;
+    padding-bottom: 25%;
+    object-position: top;
+   
+  }*/
+  /* Clear floats after the columns */
+  .secondRow{
+    background-color: aquamarine;
+  }
+  .secondRow:after {
+    content: "";
+    display: table;
+    clear: both;
+   
+  }
+
+  .column2 p{
+    
+  /* There are numerous options for individuals who are looking to get a Flu Shot in York Region: Health for All patients can call our clinic to book a Flu Shot appointment: (905) 472-2200 Medical walk-in clinics Participating pharmacies (for individuals two years or older) Designated York Region Public Health COVID-19 vaccine and flu shot clinics (by appointment only) Some workplace clinics */
+
+
+width: 777px;
+height: 70px;
+left: calc(50% - 777px/2 - 246.5px);
+top: 10px;
+
+font-family:sans-serif;
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 20px;
+padding-bottom: 3%;
+padding-left: 10px;
+/* or 40px */
+
+
+color: #1E1E1E;
+    
+  }
+  .column2 h3{
+    
+    /* Looking for Flu Shots? */
+
+width: 488px;
+height: 36px;
+left: calc(50% - 688px/2 - 268px);
+top: 1197px;
+
+font-family: sans-serif;
+font-style: normal;
+font-weight: 500;
+font-size: 30px;
+line-height: 45px;
+text-align: center;
+padding-bottom: 5%;
+
+
+color: #1E1E1E;
+
+
+  }
+
+.column2 img{
+  padding-top: 17px;
+  padding-right: 0%;
+  
+  /* pexels-karolina-grabowska-4197562 1 */
+
+position: absolute;
+width: 600px;
+height: 360px;
+left: 986px;
+top: 1160px;
+right: 15px;
+
+
+
+}
+.column2 ul{
+  /* There are numerous options for individuals who are looking to get a Flu Shot in York Region: Health for All patients can call our clinic to book a Flu Shot appointment: (905) 472-2200 Medical walk-in clinics Participating pharmacies (for individuals two years or older) Designated York Region Public Health COVID-19 vaccine and flu shot clinics (by appointment only) Some workplace clinics */
+
+padding-bottom: 5px;
+padding-left: 25px;
+
+width: 600px;
+height: 150px;
+left: calc(50% - 777px/2 - 246.5px);
+top: 10px;
+
+font-family:'serif';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+
+/* or 40px */
+
+color: #1E1E1E;}
+
+.Row3{
+  display:flex;
+  flex-direction: row;
+  background-color:lavender;
+  padding-top:40px;
+  padding-bottom: 0px;
+ /* float:right;*/
+  justify-content:flex-start;
+ /* padding-left: 18%;*/
+  
+  
+}
+.Row3 h3{
+  padding-bottom: 6%;
+  font-size: 30px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  white-space:pre-wrap;
+  text-justify: newspaper;
+  padding-left: 18%;
+  
+}
+.Row3 p{
+  line-height: 25px;
+  letter-spacing: 1px;
+  font-weight: 300px;
+  font-size: 25px;
+  
+  text-justify:distribute;
+  white-space:pre-line;
+  padding-left: 5%;
+  padding-right: 15%;
+  font-family:  Times;
+}
+.Row3 img{
+
+  padding-right:150px;
+  height:450px;
+  width: auto;
+  padding-left: 0%;
+}
+.footer{
+  Display:flex;
+  flex-direction: row;
+ 
+  padding-top: 0%;
+
+  justify-content:flex-start;
+  white-space:pre-wrap;
+  column-gap: 300px;
+  align-items:center;
+  font-size: large;
+  text-align: justify;
+  align-content:space-between;
+  background-color:#3F48CC ;
+  color: antiquewhite;
+}
+.footer-logo{
+  padding-left: 10px;
+}
+
+ 
+.icons {
+  display:flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width:100px;
+  height:110px;
+  padding-left: 5px;
+  padding-top: 40px;
+  column-gap: 10px;
+  padding-right: 40px;
+  justify-content: center;
+  padding-bottom: 10px;
+  white-space:pre-line;
+
+}
+ .icons img:hover{
+  
+    transform: scale(1.5);
+}
+#search{
+  background-color:lightblue;
+  border-color: bisque;
+  color:black;
+  width:100px;
+}
+
+
+
+
+
+  
+
+
+
